@@ -1,0 +1,252 @@
+{
+  "downloaded": "2026-12-22",
+  "provider": "AWS Open Data Terrain Tiles, Terrarium format",
+  "attribution": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+  "tiles": [
+    {
+      "z": 5,
+      "x": 14,
+      "y": 8,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/14/8.png",
+      "file": "assets/data/terrain_z5/5_14_8.png"
+    },
+    {
+      "z": 5,
+      "x": 14,
+      "y": 9,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/14/9.png",
+      "file": "assets/data/terrain_z5/5_14_9.png"
+    },
+    {
+      "z": 5,
+      "x": 14,
+      "y": 10,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/14/10.png",
+      "file": "assets/data/terrain_z5/5_14_10.png"
+    },
+    {
+      "z": 5,
+      "x": 14,
+      "y": 11,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/14/11.png",
+      "file": "assets/data/terrain_z5/5_14_11.png"
+    },
+    {
+      "z": 5,
+      "x": 14,
+      "y": 12,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/14/12.png",
+      "file": "assets/data/terrain_z5/5_14_12.png"
+    },
+    {
+      "z": 5,
+      "x": 15,
+      "y": 8,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/15/8.png",
+      "file": "assets/data/terrain_z5/5_15_8.png"
+    },
+    {
+      "z": 5,
+      "x": 15,
+      "y": 9,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/15/9.png",
+      "file": "assets/data/terrain_z5/5_15_9.png"
+    },
+    {
+      "z": 5,
+      "x": 15,
+      "y": 10,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/15/10.png",
+      "file": "assets/data/terrain_z5/5_15_10.png"
+    },
+    {
+      "z": 5,
+      "x": 15,
+      "y": 11,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/15/11.png",
+      "file": "assets/data/terrain_z5/5_15_11.png"
+    },
+    {
+      "z": 5,
+      "x": 15,
+      "y": 12,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/15/12.png",
+      "file": "assets/data/terrain_z5/5_15_12.png"
+    },
+    {
+      "z": 5,
+      "x": 16,
+      "y": 8,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/16/8.png",
+      "file": "assets/data/terrain_z5/5_16_8.png"
+    },
+    {
+      "z": 5,
+      "x": 16,
+      "y": 9,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/16/9.png",
+      "file": "assets/data/terrain_z5/5_16_9.png"
+    },
+    {
+      "z": 5,
+      "x": 16,
+      "y": 10,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/16/10.png",
+      "file": "assets/data/terrain_z5/5_16_10.png"
+    },
+    {
+      "z": 5,
+      "x": 16,
+      "y": 11,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/16/11.png",
+      "file": "assets/data/terrain_z5/5_16_11.png"
+    },
+    {
+      "z": 5,
+      "x": 16,
+      "y": 12,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/16/12.png",
+      "file": "assets/data/terrain_z5/5_16_12.png"
+    },
+    {
+      "z": 5,
+      "x": 17,
+      "y": 8,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/17/8.png",
+      "file": "assets/data/terrain_z5/5_17_8.png"
+    },
+    {
+      "z": 5,
+      "x": 17,
+      "y": 9,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/17/9.png",
+      "file": "assets/data/terrain_z5/5_17_9.png"
+    },
+    {
+      "z": 5,
+      "x": 17,
+      "y": 10,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/17/10.png",
+      "file": "assets/data/terrain_z5/5_17_10.png"
+    },
+    {
+      "z": 5,
+      "x": 17,
+      "y": 11,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/17/11.png",
+      "file": "assets/data/terrain_z5/5_17_11.png"
+    },
+    {
+      "z": 5,
+      "x": 17,
+      "y": 12,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/17/12.png",
+      "file": "assets/data/terrain_z5/5_17_12.png"
+    },
+    {
+      "z": 5,
+      "x": 18,
+      "y": 8,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/18/8.png",
+      "file": "assets/data/terrain_z5/5_18_8.png"
+    },
+    {
+      "z": 5,
+      "x": 18,
+      "y": 9,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/18/9.png",
+      "file": "assets/data/terrain_z5/5_18_9.png"
+    },
+    {
+      "z": 5,
+      "x": 18,
+      "y": 10,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/18/10.png",
+      "file": "assets/data/terrain_z5/5_18_10.png"
+    },
+    {
+      "z": 5,
+      "x": 18,
+      "y": 11,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/18/11.png",
+      "file": "assets/data/terrain_z5/5_18_11.png"
+    },
+    {
+      "z": 5,
+      "x": 18,
+      "y": 12,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/18/12.png",
+      "file": "assets/data/terrain_z5/5_18_12.png"
+    },
+    {
+      "z": 5,
+      "x": 19,
+      "y": 8,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/19/8.png",
+      "file": "assets/data/terrain_z5/5_19_8.png"
+    },
+    {
+      "z": 5,
+      "x": 19,
+      "y": 9,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/19/9.png",
+      "file": "assets/data/terrain_z5/5_19_9.png"
+    },
+    {
+      "z": 5,
+      "x": 19,
+      "y": 10,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/19/10.png",
+      "file": "assets/data/terrain_z5/5_19_10.png"
+    },
+    {
+      "z": 5,
+      "x": 19,
+      "y": 11,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/19/11.png",
+      "file": "assets/data/terrain_z5/5_19_11.png"
+    },
+    {
+      "z": 5,
+      "x": 19,
+      "y": 12,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/19/12.png",
+      "file": "assets/data/terrain_z5/5_19_12.png"
+    },
+    {
+      "z": 5,
+      "x": 20,
+      "y": 8,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/20/8.png",
+      "file": "assets/data/terrain_z5/5_20_8.png"
+    },
+    {
+      "z": 5,
+      "x": 20,
+      "y": 9,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/20/9.png",
+      "file": "assets/data/terrain_z5/5_20_9.png"
+    },
+    {
+      "z": 5,
+      "x": 20,
+      "y": 10,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/20/10.png",
+      "file": "assets/data/terrain_z5/5_20_10.png"
+    },
+    {
+      "z": 5,
+      "x": 20,
+      "y": 11,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/20/11.png",
+      "file": "assets/data/terrain_z5/5_20_11.png"
+    },
+    {
+      "z": 5,
+      "x": 20,
+      "y": 12,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/20/12.png",
+      "file": "assets/data/terrain_z5/5_20_12.png"
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "duration": 58.59708333333333,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "lead": 0.8,
+  "gap": 0.35,
+  "tail": 0.8,
+  "lines": [
+    {
+      "id": "01_polonia",
+      "text": "En septiembre de mil novecientos treinta y nueve, la invasión alemana de Polonia inició la Segunda Guerra Mundial en Europa.",
+      "subtitle": "En septiembre de 1939, la invasión alemana de Polonia inició la Segunda Guerra Mundial en Europa.",
+      "caption_parts": [
+        "En septiembre de 1939, la invasión alemana de Polonia",
+        "inició la Segunda Guerra Mundial en Europa."
+      ],
+      "voice": "em_alex",
+      "lang": "es",
+      "speed": 1.0,
+      "start": 0.8,
+      "end": 7.918,
+      "duration": 7.118
+    },
+    {
+      "id": "02_expansion",
+      "text": "El conflicto se extendió por el continente con ocupaciones, resistencias y violencia devastadora.",
+      "subtitle": "El conflicto se extendió por el continente con ocupaciones, resistencias y violencia devastadora.",
+      "caption_parts": [
+        "El conflicto se extendió por el continente",
+        "con ocupaciones, resistencias y violencia devastadora."
+      ],
+      "voice": "em_alex",
+      "lang": "es",
+      "speed": 1.0,
+      "start": 8.268,
+      "end": 13.935,
+      "duration": 5.667
+    },
+    {
+      "id": "03_francia",
+      "text": "En mil novecientos cuarenta, Alemania ocupó Francia y Gran Bretaña resistió los bombardeos.",
+      "subtitle": "En 1940, Alemania ocupó Francia y Gran Bretaña resistió los bombardeos.",
+      "voice": "em_alex",
+      "lang": "es",
+      "speed": 1.0,
+      "start": 14.285,
+      "end": 19.803,
+      "duration": 5.518
+    },
+    {
+      "id": "04_urss",
+      "text": "En mil novecientos cuarenta y uno, la invasión de la Unión Soviética amplió la guerra hacia el este.",
+      "subtitle": "En 1941, la invasión de la Unión Soviética amplió la guerra hacia el este.",
+      "caption_parts": [
+        "En 1941, la invasión de la Unión Soviética",
+        "amplió la guerra hacia el este."
+      ],
+      "voice": "em_alex",
+      "lang": "es",
+      "speed": 1.0,
+      "start": 20.153,
+      "end": 25.862,
+      "duration": 5.71
+    },
+    {
+      "id": "05_estados_unidos",
+      "text": "Ese año, Estados Unidos entró en la guerra y el conflicto se hizo global.",
+      "subtitle": "Ese año, Estados Unidos entró en la guerra y el conflicto se hizo global.",
+      "voice": "em_alex",
+      "lang": "es",
+      "speed": 1.0,
+      "start": 26.212,
+      "end": 30.4,
+      "duration": 4.188
+    },
+    {
+      "id": "06_stalingrado",
+      "text": "Entre mil novecientos cuarenta y dos y mil novecientos cuarenta y tres, Stalingrado marcó un punto de giro decisivo.",
+      "subtitle": "Entre 1942 y 1943, Stalingrado marcó un punto de giro decisivo.",
+      "voice": "em_alex",
+      "lang": "es",
+      "speed": 1.0,
+      "start": 30.75,
+      "end": 37.568,
+      "duration": 6.818
+    },
+    {
+      "id": "07_normandia",
+      "text": "En junio de mil novecientos cuarenta y cuatro, el desembarco aliado en Normandía abrió un frente en el oeste.",
+      "subtitle": "En junio de 1944, el desembarco aliado en Normandía abrió un frente en el oeste.",
+      "caption_parts": [
+        "En junio de 1944, el desembarco aliado en Normandía",
+        "abrió un frente en el oeste."
+      ],
+      "voice": "em_alex",
+      "lang": "es",
+      "speed": 1.0,
+      "start": 37.918,
+      "end": 44.132,
+      "duration": 6.214
+    },
+    {
+      "id": "08_europa",
+      "text": "En mayo de mil novecientos cuarenta y cinco, la rendición alemana puso fin a la guerra en Europa.",
+      "subtitle": "En mayo de 1945, la rendición alemana puso fin a la guerra en Europa.",
+      "voice": "em_alex",
+      "lang": "es",
+      "speed": 1.0,
+      "start": 44.482,
+      "end": 50.063,
+      "duration": 5.582
+    },
+    {
+      "id": "09_pacifico",
+      "text": "En septiembre terminó la guerra.",
+      "subtitle": "En septiembre terminó la guerra.",
+      "voice": "em_alex",
+      "lang": "es",
+      "speed": 1.0,
+      "start": 50.413,
+      "end": 52.347,
+      "duration": 1.934
+    },
+    {
+      "id": "10_memoria",
+      "text": "Seis años de destrucción dejaron decenas de millones de muertos y un mundo transformado.",
+      "subtitle": "Seis años de destrucción dejaron decenas de millones de muertos y un mundo transformado.",
+      "caption_parts": [
+        "Seis años de destrucción",
+        "dejaron decenas de millones de muertos y un mundo transformado."
+      ],
+      "voice": "em_alex",
+      "lang": "es",
+      "speed": 1.0,
+      "start": 52.697,
+      "end": 57.797,
+      "duration": 5.1
+    }
+  ],
+  "cues": [
+    {
+      "id": "01_polonia_1",
+      "line": "01_polonia",
+      "t0": 0.76,
+      "t1": 4.542,
+      "text": "En septiembre de 1939, la\ninvasión alemana de Polonia"
+    },
+    {
+      "id": "01_polonia_2",
+      "line": "01_polonia",
+      "t0": 4.542,
+      "t1": 8.118,
+      "text": "inició la Segunda Guerra\nMundial en Europa."
+    },
+    {
+      "id": "02_expansion_1",
+      "line": "02_expansion",
+      "t0": 8.228,
+      "t1": 10.972,
+      "text": "El conflicto se extendió\npor el continente"
+    },
+    {
+      "id": "02_expansion_2",
+      "line": "02_expansion",
+      "t0": 10.972,
+      "t1": 14.135,
+      "text": "con ocupaciones, resistencias\ny violencia devastadora."
+    },
+    {
+      "id": "03_francia_1",
+      "line": "03_francia",
+      "t0": 14.245,
+      "t1": 20.003,
+      "text": "En 1940, Alemania ocupó Francia y\nGran Bretaña resistió los bombardeos."
+    },
+    {
+      "id": "04_urss_1",
+      "line": "04_urss",
+      "t0": 20.113,
+      "t1": 23.166,
+      "text": "En 1941, la invasión\nde la Unión Soviética"
+    },
+    {
+      "id": "04_urss_2",
+      "line": "04_urss",
+      "t0": 23.166,
+      "t1": 26.062,
+      "text": "amplió la guerra hacia el este."
+    },
+    {
+      "id": "05_estados_unidos_1",
+      "line": "05_estados_unidos",
+      "t0": 26.172,
+      "t1": 30.6,
+      "text": "Ese año, Estados Unidos entró en la\nguerra y el conflicto se hizo global."
+    },
+    {
+      "id": "06_stalingrado_1",
+      "line": "06_stalingrado",
+      "t0": 30.71,
+      "t1": 37.768,
+      "text": "Entre 1942 y 1943, Stalingrado\nmarcó un punto de giro decisivo."
+    },
+    {
+      "id": "07_normandia_1",
+      "line": "07_normandia",
+      "t0": 37.878,
+      "t1": 41.405,
+      "text": "En junio de 1944, el\ndesembarco aliado en Normandía"
+    },
+    {
+      "id": "07_normandia_2",
+      "line": "07_normandia",
+      "t0": 41.405,
+      "t1": 44.332,
+      "text": "abrió un frente en el oeste."
+    },
+    {
+      "id": "08_europa_1",
+      "line": "08_europa",
+      "t0": 44.442,
+      "t1": 50.263,
+      "text": "En mayo de 1945, la rendición alemana\npuso fin a la guerra en Europa."
+    },
+    {
+      "id": "09_pacifico_1",
+      "line": "09_pacifico",
+      "t0": 50.373,
+      "t1": 52.547,
+      "text": "En septiembre terminó la guerra."
+    },
+    {
+      "id": "10_memoria_1",
+      "line": "10_memoria",
+      "t0": 52.657,
+      "t1": 54.911,
+      "text": "Seis años de destrucción"
+    },
+    {
+      "id": "10_memoria_2",
+      "line": "10_memoria",
+      "t0": 54.911,
+      "t1": 58.347,
+      "text": "dejaron decenas de millones de\nmuertos y un mundo transformado."
+    }
+  ]
+}

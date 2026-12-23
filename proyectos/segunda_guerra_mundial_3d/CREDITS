@@ -1,0 +1,31 @@
+# Créditos y licencias — Segunda Guerra Mundial 1939–1945
+
+La película y su código de escena se crearon para este proyecto. No se usaron imágenes generadas, footage, samples musicales, servicios pagados ni APIs con clave. El usuario es responsable de los materiales que decida reutilizar o publicar.
+
+## Datos geográficos visibles
+
+- **Natural Earth I with Shaded Relief and Water, 1:50m.** Fuente: https://naturalearth.s3.amazonaws.com/50m_raster/NE1_50M_SR_W.zip y https://www.naturalearthdata.com/ . Naturaleza jurídica: **dominio público**; términos: https://www.naturalearthdata.com/about/terms-of-use/ . Se recortó y reproyectó a Web Mercator, se aplicó una graduación cálida, color de mar por profundidad y relieve de sol bajo horneado. La copia de términos está en `assets/data/TERMS-NaturalEarth.html`.
+- **AWS Open Data Terrain Tiles / Mapzen–Tilezen, formato Terrarium, zoom 5.** Fuente: `https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png`; registro de las 35 teselas y URL exactas en `assets/data/terrain_sources.json`. Atribución requerida: **GMTED2010 y SRTM courtesy of the U.S. Geological Survey (USGS); global ETOPO1, U.S. National Oceanic and Atmospheric Administration (NOAA); datos europeos produced using Copernicus data and information funded by the European Union — EU-DEM layers, donde correspondan**. Avisos completos y condiciones de cada proveedor en `assets/data/ATTRIBUTION-Terrain.md` y https://github.com/tilezen/joerd/blob/master/docs/attribution.md . Se remodeló la malla, se limitó el rango de elevación y se aplicó exageración vertical ×12, declarada en pantalla. ETOPO1 no debe usarse para navegación; esta película es una visualización histórica esquemática.
+- Las rutas bélicas son **esquemáticas**, no trayectorias militares exactas. No se dibujan fronteras nacionales. La entrada de EE. UU. y la rendición del Pacífico se presentan como rótulos de contexto, no como pins ubicados sobre Europa.
+
+## Tipografía
+
+- **Barlow Condensed Regular y SemiBold**, The Barlow Project Authors. Fuente: https://github.com/google/fonts/tree/main/ofl/barlowcondensed . Licencia: **SIL Open Font License 1.1**. Texto completo en `assets/fonts/OFL-BarlowCondensed.txt`. Sin modificar los archivos de fuente.
+
+## Voz
+
+- **Kokoro-82M v1.0**, modelo y voces de hexgrad, licencia **Apache 2.0**; voz local `em_alex`, idioma `es`, velocidad 1.0. Fuente del modelo: https://huggingface.co/hexgrad/Kokoro-82M . Archivos ONNX distribuidos por https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0 . Runtime `kokoro-onnx`: licencia MIT. Avisos locales en `lemo-opuscar/core/tts/KOKORO-SOURCES.md` y `LICENSE-Apache-2.0.txt`. Narración sintetizada offline; no es la voz de una persona real.
+
+## Código y herramientas
+
+- **Three.js r170**, licencia MIT, incluido localmente en `lemo-opuscar/node_modules/three`.
+- **Lemo-Opuscar**, código `core/` y técnicas de `map-explainer`, licencia MIT para el código; Copyright (c) 2026 SecondFirst Pty Ltd / LemoLab. Fuente: https://github.com/lemomo-ai/lemo-opuscar y licencia en `lemo-opuscar/LICENSE`. `post.js` procede de `core/three/post.js`. No se reutilizaron la historia, el footage, la música, los rótulos ni el cierre del demo; la película no lleva marca de agua.
+- **FFmpeg 9.0.3**, **Node.js**, **Python**, **NumPy**, **SciPy**, **SoundFile**, **Pillow** y **Playwright/Chromium**, usados como herramientas locales de producción; conservan sus propias licencias. No se redistribuyen como parte del MP4.
+
+## Música y foley
+
+Composición y efectos **procedurales originales**, generados deterministamente por `tools/mix.py` con semilla 19391945: cuerdas pulsadas sintéticas, vibráfono, pedal armónico, tambor de marco, aire filtrado, whooshes y ticks. No hay samples de terceros ni obras musicales existentes.
+
+## Fuentes históricas
+
+Las afirmaciones y fechas se documentan con USHMM, Imperial War Museums y Britannica en `FACTS.md`. Esas fuentes se usaron para verificación textual; no se incorporaron sus fotografías, mapas, vídeos ni textos extensos a la película.

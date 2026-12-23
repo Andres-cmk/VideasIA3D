@@ -1,0 +1,30 @@
+.cache/
+.venv*/
+node_modules/
+lemo-opuscar/
+herramientas/
+
+# Python
+__pycache__/
+*.pyc
+
+# Temporales y pruebas
+audio/prueba*
+proyectos/*/tmp/
+proyectos/*/audio/voz/
+proyectos/*/audio/*.wav
+proyectos/*/video/
+proyectos/*/stills/
+proyectos/*/out/
+proyectos/*/tools/__pycache__/
+
+# Datos crudos pesados (se pueden volver a descargar; assets/map/ sí se versiona)
+proyectos/*/assets/data/NE1_50M_SR_W/
+
+# Entregables pesados: van en GitHub Releases o Git LFS
+out/*.mp4
+out/*validation*.json
+
+# Varios
+*.log
+.DS_Store

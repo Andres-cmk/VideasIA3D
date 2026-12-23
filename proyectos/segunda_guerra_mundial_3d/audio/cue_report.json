@@ -1,0 +1,92 @@
+[
+  {
+    "event": "polonia",
+    "type": "marker",
+    "picture": 0.8,
+    "foley": 0.8
+  },
+  {
+    "event": "polonia",
+    "type": "route",
+    "picture": 0.8500000000000001,
+    "foley": 0.8500000000000001
+  },
+  {
+    "event": "francia",
+    "type": "route",
+    "picture": 8.350000000000001,
+    "foley": 8.350000000000001
+  },
+  {
+    "event": "francia",
+    "type": "marker",
+    "picture": 14.25,
+    "foley": 14.25
+  },
+  {
+    "event": "bretana",
+    "type": "route",
+    "picture": 14.35,
+    "foley": 14.35
+  },
+  {
+    "event": "bretana",
+    "type": "marker",
+    "picture": 14.4,
+    "foley": 14.4
+  },
+  {
+    "event": "urss",
+    "type": "marker",
+    "picture": 20.15,
+    "foley": 20.15
+  },
+  {
+    "event": "urss",
+    "type": "route",
+    "picture": 20.2,
+    "foley": 20.2
+  },
+  {
+    "event": "us",
+    "type": "context",
+    "picture": 26.152,
+    "foley": 26.152
+  },
+  {
+    "event": "stalingrado",
+    "type": "marker",
+    "picture": 30.701,
+    "foley": 30.701
+  },
+  {
+    "event": "normandia",
+    "type": "marker",
+    "picture": 37.568,
+    "foley": 37.568
+  },
+  {
+    "event": "normandia",
+    "type": "route",
+    "picture": 37.951,
+    "foley": 37.951
+  },
+  {
+    "event": "europa",
+    "type": "marker",
+    "picture": 44.132,
+    "foley": 44.132
+  },
+  {
+    "event": "pacific",
+    "type": "context",
+    "picture": 50.363,
+    "foley": 50.363
+  },
+  {
+    "event": "memorial",
+    "type": "context",
+    "picture": 52.800000000000004,
+    "foley": 52.800000000000004
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "width": 1024,
+  "height": 808,
+  "bounds": {
+    "lonMin": -12.0,
+    "lonMax": 50.0,
+    "latMin": 35.0,
+    "latMax": 65.0
+  },
+  "projection": "Web Mercator",
+  "meshWidth": 20.0,
+  "meshHeight": 15.78125,
+  "metersPerUnit": 220000.0,
+  "verticalExaggeration": 12.0,
+  "elevation": "elevation_f32_le.bin",
+  "albedo": "albedo.jpg",
+  "terrainZoom": 5,
+  "credits": "Natural Earth 1:50m (public domain); AWS/Mapzen Terrarium z5 (attribution); routes schematic; relief \u00d712"
+}
